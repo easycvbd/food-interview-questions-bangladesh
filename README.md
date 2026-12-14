@@ -1,52 +1,40 @@
-# 🍚 Food Interview Questions Bangladesh | খাদ্য ইন্টারভিউ প্রশ্ন
+# Food Interview Questions Bangladesh — খাদ্য ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+খাদ্য পরিদর্শক ও খাদ্য অধিদপ্তরের ভাইভায় **খাদ্যশস্য সংরক্ষণ, OMS, ভেজাল পরীক্ষা** আর সাম্প্রতিক খাদ্য পরিস্থিতি থেকে প্রশ্ন আসে। এই পেজে **food inspector viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Food Interview Questions Bangladesh** by **Easy CV BD** helps food inspector and Food Department candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ food প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/food-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**খাদ্য ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড খাদ্য পরিদর্শক ও খাদ্য অধিদপ্তর প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to join the Food Department?
+3. What are the main duties of a food inspector?
+4. How is food grain stored in a government godown?
+5. How do you check food quality and adulteration?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🍚 Live Food Interview Questions | https://easycvbd.com/interview-question-generator/food-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **খাদ্য সংরক্ষণ** — গুদামে শস্য রাখা, আর্দ্রতা ও পোকা নিয়ন্ত্রণ
+- **OMS ও খাদ্য নিরাপত্তা** — খোলা বাজারে বিক্রি ও খাদ্যবান্ধব কর্মসূচি
+- **মান ও ভেজাল** — নমুনা সংগ্রহ, পরীক্ষা ও আইনি ব্যবস্থা
+- **নিজের জেলা ও সাম্প্রতিক বিষয়** — জেলার তথ্য ও দেশের হালনাগাদ খবর
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to join the Food Department? | কেন খাদ্য অধিদপ্তরে যোগ দিতে চান? |
-| 3 | What are the main duties of a food inspector? | খাদ্য পরিদর্শকের প্রধান দায়িত্ব কী? |
-| 4 | How is food grain stored in a government godown? | সরকারি গুদামে খাদ্যশস্য কীভাবে সংরক্ষণ করা হয়? |
-| 5 | How do you check food quality and adulteration? | খাদ্যের মান ও ভেজাল কীভাবে পরীক্ষা করেন? |
+- খাদ্য সংরক্ষণ, OMS ও সাম্প্রতিক বিষয় রিভিশন দিন
+- আনুষ্ঠানিক পোশাকে ভদ্রভাবে উত্তর দিন, সব মূল সার্টিফিকেট সঙ্গে নিন
+- সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise food storage, OMS, and current affairs. | খাদ্য সংরক্ষণ, OMS ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Dress formally and answer politely. | আনুষ্ঠানিক পোশাক পরুন ও ভদ্রভাবে উত্তর দিন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ food category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Government Job CV Format](https://github.com/easycvbd/govt-job-cv-format) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-food interview questions bangladesh, food inspector viva bd, food department job interview, খাদ্য ইন্টারভিউ প্রশ্ন, খাদ্য পরিদর্শক ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — food interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
